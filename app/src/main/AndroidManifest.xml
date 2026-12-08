@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Quyền truy cập Internet để gọi Firebase Auth, Firestore và Gemini API -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Quyền kiểm tra trạng thái mạng (Wi-Fi / 4G) trước khi gửi yêu cầu -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Quyền sử dụng Camera để chụp ảnh bài tập gửi AI -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Quyền gửi thông báo nhắc học tập (bắt buộc từ Android 13 / API 33 trở lên) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Đánh dấu camera không bắt buộc để thiết bị không có camera vẫn cài được app -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!-- Android 11+ (API 30+) yêu cầu khai báo queries để TextToSpeech và nhận diện giọng nói thấy dịch vụ hệ thống -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AIMentor">
+
+        <!-- FileProvider giúp ứng dụng Camera hệ thống ghi ảnh chụp vào thư mục cache riêng của app một cách an toàn -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AIMentor"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

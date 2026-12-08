@@ -1,0 +1,246 @@
+<resources>
+    <string name="app_name">AI Study Mentor</string>
+
+    <!-- Tên 4 tab chính ở thanh điều hướng dưới cùng (Bottom Bar) -->
+    <string name="tab_ask_ai">Hỏi AI</string>
+    <string name="tab_library">Thư viện</string>
+    <string name="tab_practice">Luyện tập</string>
+    <string name="tab_progress">Tiến độ</string>
+
+    <!-- Tiêu đề và điều hướng màn hình Cài đặt -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_content_description">Mở cài đặt</string>
+    <string name="navigate_back">Quay lại</string>
+
+    <!-- Nội dung giữ chỗ cho các tab ở Giai đoạn 1 -->
+    <string name="ask_ai_placeholder_title">Hỏi đáp học tập với AI</string>
+    <string name="ask_ai_placeholder_desc">Bạn có thể nhập câu hỏi hoặc chụp ảnh bài tập để AI hướng dẫn từng bước. Chức năng hỏi AI sẽ được hoàn thiện ở Giai đoạn 4.</string>
+    <string name="library_placeholder_title">Thư viện câu hỏi đã lưu</string>
+    <string name="library_placeholder_desc">Nơi lưu lịch sử hỏi đáp, tìm kiếm, đánh dấu câu quan trọng và xem lại khi không có mạng (Giai đoạn 5).</string>
+    <string name="practice_placeholder_title">Luyện tập theo bài đã hỏi</string>
+    <string name="practice_placeholder_desc">AI tạo câu hỏi trắc nghiệm, trả lời ngắn và điền chỗ trống từ chính kiến thức bạn đã hỏi (Giai đoạn 7).</string>
+    <string name="progress_placeholder_title">Tiến độ học tập</string>
+    <string name="progress_placeholder_desc">Thống kê số câu hỏi, môn học nổi bật, tỷ lệ làm đúng và nhận xét từ AI (Giai đoạn 8).</string>
+
+    <!-- Cài đặt giao diện & trạng thái cấu hình -->
+    <string name="settings_theme_section">Giao diện Material 3</string>
+    <string name="settings_theme_style_label">Bảng màu chủ đạo</string>
+    <string name="settings_dark_mode_label">Chế độ sáng / tối</string>
+    <string name="theme_style_indigo">Xanh học thuật</string>
+    <string name="theme_style_ocean">Đại dương</string>
+    <string name="theme_style_forest">Rừng xanh</string>
+    <string name="theme_style_sunset">Hoàng hôn</string>
+    <string name="dark_mode_system">Theo hệ thống</string>
+    <string name="dark_mode_light">Sáng</string>
+    <string name="dark_mode_dark">Tối</string>
+
+    <string name="settings_config_section">Trạng thái kết nối dịch vụ</string>
+    <string name="config_gemini_ready">Gemini API Key: Đã cấu hình</string>
+    <string name="config_gemini_missing">Gemini API Key: Đang dùng chế độ giả lập (chưa có key)</string>
+    <string name="config_firebase_ready">Firebase: Đã có google-services.json</string>
+    <string name="config_firebase_missing">Firebase: Đang dùng chế độ cục bộ (chưa có google-services.json)</string>
+
+    <!-- Giai đoạn 2: Đăng nhập, Đăng ký, 2FA, Đăng xuất -->
+    <string name="auth_subtitle">Trợ lý học tập cá nhân cho học sinh &amp; sinh viên</string>
+    <string name="auth_local_mode_banner">Đang chạy ở chế độ đăng nhập cục bộ vì chưa có file google-services.json. Bạn vẫn có thể đăng ký, đăng nhập và thử nghiệm đầy đủ luồng.</string>
+    <string name="auth_login_tab">Đăng nhập</string>
+    <string name="auth_register_tab">Đăng ký</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_password_label">Mật khẩu</string>
+    <string name="auth_confirm_password_label">Nhập lại mật khẩu</string>
+    <string name="auth_toggle_password">Hiện hoặc ẩn mật khẩu</string>
+    <string name="auth_password_rule_hint">Tối thiểu 8 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt</string>
+    <string name="auth_login_button">Đăng nhập</string>
+    <string name="auth_register_button">Tạo tài khoản</string>
+
+    <string name="auth_password_empty">Vui lòng nhập mật khẩu.</string>
+    <string name="auth_password_too_short">Mật khẩu phải có ít nhất 8 ký tự.</string>
+    <string name="auth_password_missing_upper">Mật khẩu cần ít nhất 1 chữ hoa (A-Z).</string>
+    <string name="auth_password_missing_lower">Mật khẩu cần ít nhất 1 chữ thường (a-z).</string>
+    <string name="auth_password_missing_digit">Mật khẩu cần ít nhất 1 chữ số (0-9).</string>
+    <string name="auth_password_missing_special">Mật khẩu cần ít nhất 1 ký tự đặc biệt (ví dụ: @, #, !, $).</string>
+    <string name="auth_confirm_password_mismatch">Mật khẩu nhập lại chưa khớp.</string>
+
+    <string name="auth_error_invalid_email">Email chưa đúng định dạng (ví dụ: ten@gmail.com).</string>
+    <string name="auth_error_wrong_password">Sai mật khẩu hoặc thông tin đăng nhập chưa đúng.</string>
+    <string name="auth_error_user_not_found">Email này chưa được đăng ký tài khoản.</string>
+    <string name="auth_error_email_in_use">Email này đã được đăng ký trước đó.</string>
+    <string name="auth_error_network">Không có kết nối mạng. Vui lòng kiểm tra Wi-Fi/4G và thử lại.</string>
+    <string name="auth_error_too_many_requests">Bạn thử quá nhiều lần. Vui lòng đợi ít phút rồi thử lại.</string>
+    <string name="auth_error_generic">Có lỗi xảy ra khi xác thực. Vui lòng thử lại.</string>
+
+    <string name="auth_2fa_title">Xác thực 2 bước (2FA)</string>
+    <string name="auth_2fa_description">Nhập mã xác minh cho tài khoản %1$s để hoàn tất đăng nhập.</string>
+    <string name="auth_2fa_demo_hint">Khung 2FA mẫu: nhập mã %1$s (xem MANUAL_STEPS.md để nối Firebase MFA thật).</string>
+    <string name="auth_2fa_code_label">Mã xác minh (6 chữ số)</string>
+    <string name="auth_2fa_verify_button">Xác nhận</string>
+    <string name="auth_2fa_invalid_code">Mã xác minh chưa đúng. Vui lòng kiểm tra lại.</string>
+
+    <string name="settings_account_section">Tài khoản &amp; Bảo mật</string>
+    <string name="settings_logged_in_as">Đang đăng nhập: %1$s</string>
+    <string name="settings_2fa_toggle">Xác thực 2 bước (2FA)</string>
+    <string name="settings_2fa_subtitle">Yêu cầu thêm mã xác minh khi đăng nhập. Hiện dùng khung mô phỏng cục bộ.</string>
+    <string name="settings_logout_button">Đăng xuất</string>
+    <string name="settings_saved_accounts_title">Tài khoản đã lưu trong hệ thống (%1$d)</string>
+    <string name="settings_saved_accounts_subtitle">Mỗi tài khoản đăng ký mới đều được tự động lưu vào cơ sở dữ liệu hệ thống.</string>
+    <string name="settings_saved_account_active">Đang dùng</string>
+
+    <!-- Giai đoạn 3: Thiết lập lần đầu & Hồ sơ học tập -->
+    <string name="onboarding_title">Thiết lập hồ sơ học tập</string>
+    <string name="onboarding_subtitle">Chọn cấp học, môn quan tâm và kiểu giải thích để AI Mentor hướng dẫn phù hợp nhất với bạn.</string>
+    <string name="onboarding_level_label">1. Cấp học của bạn</string>
+    <string name="onboarding_subjects_label">2. Môn quan tâm (chọn nhiều)</string>
+    <string name="onboarding_style_label">3. Kiểu giải thích mong muốn</string>
+    <string name="onboarding_subject_required">Vui lòng chọn ít nhất 1 môn học.</string>
+    <string name="onboarding_start_button">Bắt đầu học</string>
+
+    <string name="level_middle_school">Cấp 2 (THCS)</string>
+    <string name="level_high_school">Cấp 3 (THPT)</string>
+    <string name="level_university">Đại học</string>
+
+    <string name="subject_math">Toán</string>
+    <string name="subject_science">Khoa học tự nhiên</string>
+    <string name="subject_physics">Vật lý</string>
+    <string name="subject_chemistry">Hóa học</string>
+    <string name="subject_biology">Sinh học</string>
+    <string name="subject_literature">Ngữ văn</string>
+    <string name="subject_english">Tiếng Anh</string>
+    <string name="subject_programming">Tin học / Lập trình</string>
+    <string name="subject_history">Lịch sử</string>
+    <string name="subject_geography">Địa lý</string>
+    <string name="subject_civics">GDCD / KTPL</string>
+    <string name="subject_economics">Kinh tế / Quản trị</string>
+    <string name="subject_engineering">Kỹ thuật / Điện tử</string>
+    <string name="subject_language">Ngoại ngữ khác</string>
+
+    <string name="style_concise">Ngắn gọn</string>
+    <string name="style_detailed">Chi tiết</string>
+    <string name="style_step_by_step">Từng bước</string>
+
+    <string name="settings_study_profile_section">Hồ sơ học tập</string>
+    <string name="settings_profile_level">Cấp học: %1$s</string>
+    <string name="settings_profile_subjects">Môn quan tâm: %1$s</string>
+    <string name="settings_profile_style">Kiểu giải thích: %1$s</string>
+    <string name="settings_edit_profile_button">Chỉnh sửa hồ sơ học tập</string>
+    <string name="save_changes">Lưu</string>
+    <string name="cancel">Hủy</string>
+
+    <!-- Giai đoạn 4: Hỏi AI (chữ và ảnh) -->
+    <string name="ask_ai_input_label">Câu hỏi học tập</string>
+    <string name="ask_ai_input_placeholder">Ví dụ: Giải phương trình 2x + 5 = 15 hoặc chụp ảnh bài tập…</string>
+    <string name="ask_ai_take_photo">Chụp ảnh</string>
+    <string name="ask_ai_pick_gallery">Chọn ảnh</string>
+    <string name="ask_ai_voice_input">Nói</string>
+    <string name="ask_ai_voice_prompt">Hãy nói câu hỏi học tập của bạn…</string>
+    <string name="ask_ai_voice_unavailable">Thiết bị chưa cài dịch vụ nhận diện giọng nói.</string>
+    <string name="ask_ai_speak_answer">Nghe AI đọc</string>
+    <string name="ask_ai_stop_speaking">Dừng đọc</string>
+    <string name="ask_ai_compressing_image">Đang nén ảnh để gửi nhanh hơn…</string>
+    <string name="ask_ai_image_preview">Ảnh bài tập đã chọn</string>
+    <string name="ask_ai_remove_image">Xóa ảnh</string>
+    <string name="ask_ai_image_compressed_info">Đã nén ảnh gọn nhẹ: %1$d KB</string>
+    <string name="ask_ai_submit_button">Hỏi AI</string>
+    <string name="ask_ai_loading">AI đang phân tích…</string>
+    <string name="ask_ai_empty_input">Vui lòng nhập câu hỏi hoặc chọn ảnh bài tập.</string>
+    <string name="ask_ai_image_read_error">Không đọc được ảnh vừa chọn. Vui lòng thử ảnh khác.</string>
+    <string name="ask_ai_camera_permission_denied">Bạn chưa cấp quyền Camera. Hãy cấp quyền hoặc dùng nút Chọn ảnh.</string>
+    <string name="ask_ai_error_offline">Chưa có kết nối mạng để gọi Gemini AI.</string>
+    <string name="ask_ai_error_generic">Không thể nhận câu trả lời từ AI. Vui lòng thử lại.</string>
+
+    <string name="ask_ai_subject_badge">Môn: %1$s</string>
+    <string name="ask_ai_difficulty_badge">Độ khó: %1$s</string>
+    <string name="ask_ai_mock_badge">Chế độ giả lập</string>
+    <string name="ask_ai_followup_title">Khám phá thêm</string>
+    <string name="followup_simpler">Giải thích đơn giản hơn</string>
+    <string name="followup_alternative">Cách giải khác</string>
+    <string name="followup_summary">Tóm tắt khái niệm chính</string>
+    <string name="followup_common_mistakes">Lỗi thường gặp</string>
+    <string name="followup_next_questions">Câu hỏi gợi ý tiếp theo</string>
+
+    <!-- Giai đoạn 6: Tiết kiệm chi phí AI (Cache & Giới hạn) -->
+    <string name="ask_ai_cached_badge">Từ bộ nhớ đệm (tiết kiệm AI)</string>
+    <string name="settings_cache_section">Thống kê Cache &amp; Giới hạn AI</string>
+    <string name="settings_cache_hits">Trúng cache (24h): %1$d lần</string>
+    <string name="settings_cache_misses">Trượt cache (24h): %1$d lần</string>
+    <string name="settings_cache_rate">Tỷ lệ tiết kiệm AI: %1$d%%</string>
+    <string name="settings_rate_limit_remaining">Lượt hỏi còn lại hôm nay: %1$d / %2$d</string>
+
+    <!-- Giai đoạn 7: Luyện tập Quiz AI -->
+    <string name="practice_title">Luyện tập cùng AI</string>
+    <string name="practice_subtitle">AI sẽ tạo bài tập trắc nghiệm, trả lời ngắn và điền chỗ trống từ chính các câu bạn đã hỏi.</string>
+    <string name="practice_start_button">Tạo bài luyện tập mới</string>
+    <string name="practice_generating">AI đang soạn bài tập từ lịch sử học tập...</string>
+    <string name="practice_history_title">Lịch sử luyện tập</string>
+    <string name="practice_history_empty">Chưa có bài luyện tập nào. Hãy tạo bài đầu tiên nhé!</string>
+    <string name="practice_question_progress">Câu %1$d / %2$d</string>
+    <string name="quiz_type_multiple_choice">Trắc nghiệm</string>
+    <string name="quiz_type_short_answer">Trả lời ngắn</string>
+    <string name="quiz_type_fill_blank">Điền chỗ trống</string>
+    <string name="practice_answer_input_label">Nhập đáp án của bạn</string>
+    <string name="practice_check_button">Kiểm tra</string>
+    <string name="practice_feedback_correct">Chính xác!</string>
+    <string name="practice_feedback_wrong">Chưa đúng. Đáp án: %1$s</string>
+    <string name="practice_next_button">Câu tiếp theo</string>
+    <string name="practice_finish_button">Hoàn thành &amp; Lưu điểm</string>
+    <string name="practice_summary_title">Hoàn thành bài luyện tập!</string>
+    <string name="practice_summary_score">Đúng %1$d/%2$d câu (%3$d%%)</string>
+    <string name="practice_retry_button">Làm bộ câu hỏi khác</string>
+    <string name="practice_back_lobby_button">Quay lại danh sách</string>
+
+    <!-- Giai đoạn 8: Tiến độ học tập & Biểu đồ -->
+    <string name="progress_title">Tiến độ học tập</string>
+    <string name="progress_refresh">Làm mới số liệu</string>
+    <string name="progress_total_questions">Tổng câu hỏi</string>
+    <string name="progress_top_subject">Môn hỏi nhiều nhất</string>
+    <string name="progress_quiz_accuracy">Tỷ lệ đúng Quiz</string>
+    <string name="progress_review_time">Thời gian xem lại</string>
+    <string name="progress_no_data">Chưa có</string>
+    <string name="progress_chart_title">Phân bổ câu hỏi theo môn</string>
+    <string name="progress_chart_empty">Hỏi AI thêm để xem biểu đồ phân bổ môn học.</string>
+    <string name="progress_ai_insight_title">Nhận xét từ AI Mentor</string>
+
+    <!-- Giai đoạn 9: XP, Cấp độ, Huy hiệu & Bảng xếp hạng -->
+    <string name="gamification_level_xp">Cấp %1$d • %2$d XP</string>
+    <string name="gamification_next_level_progress">Tiến trình lên cấp: %1$d / %2$d XP</string>
+    <string name="gamification_badges_title">Huy hiệu thành tích</string>
+    <string name="gamification_badges_empty">Hỏi câu đầu tiên hoặc làm quiz để mở khóa huy hiệu!</string>
+    <string name="gamification_leaderboard_title">Bảng xếp hạng toàn cầu (ẩn danh)</string>
+    <string name="settings_gamification_section">Biệt danh &amp; Avatar (Cấp %1$d)</string>
+    <string name="settings_nickname_label">Biệt danh hiển thị trên bảng xếp hạng</string>
+    <string name="settings_save_nickname">Lưu biệt danh</string>
+    <string name="settings_avatar_label">Chọn Avatar mở khóa theo cấp:</string>
+    <string name="settings_theme_locked_suffix">(Cấp %1$d)</string>
+
+    <!-- Giai đoạn 10: Thông báo WorkManager -->
+    <string name="settings_notifications_section">Thông báo học tập</string>
+    <string name="notif_bookmark_title">Nhắc xem lại câu đã lưu</string>
+    <string name="notif_mistake_title">Cảnh báo lỗi lặp lại &amp; chủ đề yếu</string>
+    <string name="notif_motivation_title">Tin nhắn động viên mỗi ngày</string>
+    <string name="notif_daily_summary_title">Tóm tắt học tập hàng ngày</string>
+
+    <!-- Giai đoạn 11: Bảo mật & Quyền riêng tư -->
+    <string name="privacy_policy_title">Chính sách quyền riêng tư</string>
+    <string name="privacy_policy_body">AI Study Mentor chỉ thu thập email đăng nhập, hồ sơ học tập và lịch sử câu hỏi nhằm phục vụ việc giải bài tập cá nhân hóa. Dữ liệu cục bộ nhạy cảm được mã hóa bằng AES-256 (EncryptedSharedPreferences) và bảng xếp hạng chỉ hiển thị biệt danh ẩn danh.</string>
+    <string name="privacy_gdpr_coppa_note">Tuân thủ GDPR &amp; COPPA: Học sinh có toàn quyền xem, chỉnh sửa hoặc xóa vĩnh viễn toàn bộ dữ liệu học tập của mình bất kỳ lúc nào. Ứng dụng không chia sẻ dữ liệu cá nhân cho bên thứ ba phục vụ quảng cáo.</string>
+    <string name="privacy_delete_section_title">Quyền kiểm soát dữ liệu (Xóa tài khoản)</string>
+    <string name="privacy_delete_section_desc">Thao tác này sẽ xóa toàn bộ lịch sử hỏi đáp, bài luyện tập, điểm XP trên máy và đăng xuất tài khoản của bạn.</string>
+    <string name="privacy_delete_button">Xóa dữ liệu tài khoản</string>
+    <string name="privacy_delete_confirm_title">Xác nhận xóa dữ liệu?</string>
+    <string name="privacy_delete_confirm_message">Toàn bộ lịch sử câu hỏi, quiz và điểm XP của bạn sẽ bị xóa vĩnh viễn và không thể khôi phục.</string>
+    <string name="privacy_delete_confirm_action">Xóa vĩnh viễn</string>
+
+    <!-- Thư viện câu hỏi -->
+    <string name="library_suggested_title">Gợi ý ôn lại</string>
+    <string name="library_suggested_action">Xem</string>
+    <string name="library_search_hint">Tìm câu hỏi…</string>
+    <string name="library_offline_pending">Chờ gửi</string>
+    <string name="library_bookmark_cd">Lưu lại</string>
+    <string name="library_empty_title">Thư viện đang trống</string>
+    <string name="library_empty_subtitle">Hỏi AI câu đầu tiên để bắt đầu!</string>
+    <string name="library_no_results">Không tìm thấy kết quả</string>
+    <string name="library_clear_filters">Xóa bộ lọc</string>
+    <string name="library_bookmarked_filter">Đã lưu</string>
+    <string name="library_count_format">%1$d câu hỏi</string>
+    <string name="library_suggested_format">Bạn hay hỏi về %1$s</string>
+    <string name="close">Đóng</string>
+</resources>

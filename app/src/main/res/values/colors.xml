@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Indigo -->
+    <color name="indigo_primary">#FF4355B9</color>
+    <color name="indigo_secondary_container">#FFE0E1F9</color>
+    <!-- Ocean -->
+    <color name="ocean_primary">#FF006494</color>
+    <color name="ocean_secondary_container">#FFD2E4F7</color>
+    <!-- Forest -->
+    <color name="forest_primary">#FF2B6B29</color>
+    <color name="forest_secondary_container">#FFD7E8CD</color>
+    <!-- Sunset -->
+    <color name="sunset_primary">#FFB34700</color>
+    <color name="sunset_secondary_container">#FFFFDBCB</color>
+
+    <color name="error_container">#FFFFDAD6</color>
+    <color name="on_error_container">#FF410002</color>
+    <color name="error_color">#FFBA1A1A</color>
+</resources>

@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AIMentor" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_primary</item>
+    </style>
+
+    <style name="Theme.AIMentor" parent="Base.Theme.AIMentor" />
+
+    <style name="Theme.AIMentor.Indigo" parent="Theme.AIMentor">
+        <item name="colorPrimary">@color/indigo_primary</item>
+    </style>
+
+    <style name="Theme.AIMentor.Ocean" parent="Theme.AIMentor">
+        <item name="colorPrimary">@color/ocean_primary</item>
+    </style>
+
+    <style name="Theme.AIMentor.Forest" parent="Theme.AIMentor">
+        <item name="colorPrimary">@color/forest_primary</item>
+    </style>
+
+    <style name="Theme.AIMentor.Sunset" parent="Theme.AIMentor">
+        <item name="colorPrimary">@color/sunset_primary</item>
+    </style>
+</resources>

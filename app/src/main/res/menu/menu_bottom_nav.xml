@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_ask_ai"
+        android:icon="@drawable/ic_auto_awesome"
+        android:title="@string/tab_ask_ai" />
+    <item
+        android:id="@+id/nav_library"
+        android:icon="@drawable/ic_bookmarks"
+        android:title="@string/tab_library" />
+    <item
+        android:id="@+id/nav_practice"
+        android:icon="@drawable/ic_quiz"
+        android:title="@string/tab_practice" />
+    <item
+        android:id="@+id/nav_progress"
+        android:icon="@drawable/ic_bar_chart"
+        android:title="@string/tab_progress" />
+</menu>

@@ -1,0 +1,28 @@
+// firestore.rules — Quy tắc bảo mật Cloud Firestore cho AI Study Mentor
+// Mục đích bảo mật: Đảm bảo mỗi học sinh chỉ đọc/ghi được dữ liệu cá nhân của chính mình,
+// tránh rò rỉ lịch sử hỏi đáp hoặc hồ sơ sang tài khoản khác.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Dữ liệu cá nhân của từng user (hồ sơ học tập, lịch sử Q&A):
+    // Chỉ cho phép khi đã đăng nhập và uid trùng với document {userId}
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /{subcollection=**} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // Bảng xếp hạng ẩn danh:
+    // Người dùng đã đăng nhập có thể xem bảng xếp hạng chung,
+    // nhưng chỉ được ghi/cập nhật đúng bản ghi của chính mình (không chứa email)
+    match /leaderboard/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.auth.uid == userId
+                   && !('email' in request.resource.data);
+    }
+  }
+}
